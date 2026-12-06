@@ -1,0 +1,10 @@
+[
+  {
+    "id": "phimngan_net",
+    "name": "Phim Ngắn Net",
+    "version": "2.0.0",
+    "script": "sources/phimngan/phimngan.js",
+    "baseUrl": "https://phimngan.net",
+    "status": "baseline-unverified"
+  }
+]
